@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>flowly — Lern-OS für Studierende</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="scrollytelling-container">
+    
+    <!-- LEFT: TEXT CONTENT -->
+    <aside class="narrative-panel">
+      
+      <!-- Trigger 1: Pain -->
+      <section class="trigger trigger-1">
+        <h2 class="trigger-heading">Dein Lern-Alltag ist zersplittert.</h2>
+        <p>Drei, vier, fünf verschiedene Apps. Jede für etwas anderes.</p>
+        <p>Eine für Aufgaben. Eine für Notizen. Eine für Flashcards.</p>
+        <p class="highlight">Dein Überblick? Weg. Deine Zeit? Verschwendet. Dein Fokus? Verloren.</p>
+        <p class="sub">Das ist nicht Lernen. Das ist Chaos.</p>
+      </section>
+
+      <!-- Trigger 2: Realization -->
+      <section class="trigger trigger-2">
+        <h2 class="trigger-heading">Wenn du nur EINES hättest.</h2>
+        <p>Ein System. Ein Überblick. Eine Quelle der Wahrheit.</p>
+        <p class="highlight">Keine Kontextwechsel mehr. Kein „Wo war das nochmal?"</p>
+        <p>Nur: Klarheit.</p>
+      </section>
+
+      <!-- Trigger 3: Solution — Mapping -->
+      <section class="trigger trigger-3">
+        <h2 class="trigger-heading">flowly zeigt dir, wie dein Wissen zusammenhängt.</h2>
+        <p>Die <strong>Synaptic Mapper</strong> verwandelt deine Konzepte in ein Netzwerk.</p>
+        <p class="highlight">Keine linearen Listen. Stattdessen: Das, was wirklich funktioniert.</p>
+        <p>Eine radialsymmetrische Mindmap, die zeigt:</p>
+        <ul>
+          <li><strong>Wie komplex</strong> ist das Konzept? (Ring-Länge)</li>
+          <li><strong>Wie sicher</strong> bist du darin? (Ring-Füllstand)</li>
+          <li><strong>Welche Konzepte</strong> sind verwandt? (Verbindungslinien)</li>
+        </ul>
+        <p>Du siehst dein Wissen, bevor du es auswendig lernst.</p>
+      </section>
+
+      <!-- Trigger 4: Power -->
+      <section class="trigger trigger-4">
+        <h2 class="trigger-heading">Aber ein Netzwerk ist nur schön, wenn es arbeitet.</h2>
+        <p>Deshalb: Dein persönlicher <strong>KI-Tutor</strong> sitzt neben dir.</p>
+        <p class="highlight">Er sieht, wo du steckst. Er erklärt einfacher. Sofort.</p>
+        <p>Und damit du nicht aufgibst: <strong>Gamification</strong>.</p>
+        <p class="stat">97% empfehlen flowly weiter. 40% bessere Klausurnoten.</p>
+      </section>
+
+      <!-- Trigger 5: CTA -->
+      <section class="trigger trigger-5">
+        <h2 class="trigger-heading">Das Ergebnis? Du kommst in den Flow.</h2>
+        <p class="highlight">Keine Ablenkung. Keine Überforderung. Keine Frustration.</p>
+        <p>Das ist nicht irgendeine App. Das ist dein Lern-Betriebssystem.</p>
+        <p class="cta-text">Bereit?</p>
+      </section>
+
+    </aside>
+
+    <!-- RIGHT: VISUAL CONTAINER (Sticky) -->
+    <aside class="visual-panel">
+      
+      <!-- Chaos State -->
+      <div class="visual-state visual-state-1 active">
+        <div class="dashboard blurred-chaos">
+          <div class="chaos-icons">
+            <div class="icon icon-notion">📂</div>
+            <div class="icon icon-onenote">📝</div>
+            <div class="icon icon-quizlet">📋</div>
+            <div class="icon icon-calendar">📅</div>
+            <div class="icon icon-task">✓</div>
+          </div>
+        </div>
+        <p class="visual-label">Zersplittertes Lernen</p>
+      </div>
+
+      <!-- Clear Dashboard -->
+      <div class="visual-state visual-state-2">
+        <div class="dashboard clean">
+          <div class="hero-section">
+            <h3 class="hero-greeting">Guten Morgen, <em>Lernende.</em></h3>
+            <p class="hero-subtext">Heute schon 172 Minuten gelernt.</p>
+            <div class="hero-stats">
+              <div class="stat-box">
+                <div class="stat-number">172</div>
+                <div class="stat-label">Lernminuten</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">89</div>
+                <div class="stat-label">Karten geübt</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">7</div>
+                <div class="stat-label">Konzepte</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">2</div>
+                <div class="stat-label">Fächer</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="visual-label">Integrierte Übersicht</p>
+      </div>
+
+      <!-- Mindmap Visualization -->
+      <div class="visual-state visual-state-3">
+        <div class="mindmap-container">
+          <svg class="mindmap-svg" viewBox="0 0 400 400">
+            <!-- Central Hub -->
+            <circle class="hub" cx="200" cy="200" r="40" />
+            <text class="hub-text" x="200" y="205" text-anchor="middle">Wirtschafts-informatik</text>
+
+            <!-- Connecting Lines -->
+            <line class="connection" x1="200" y1="200" x2="200" y2="80" />
+            <line class="connection" x1="200" y1="200" x2="320" y2="140" />
+            <line class="connection" x1="200" y1="200" x2="320" y2="260" />
+            <line class="connection" x1="200" y1="200" x2="120" y2="300" />
+            <line class="connection" x1="200" y1="200" x2="280" y2="320" />
+
+            <!-- Nodes -->
+            <g class="mindmap-node" data-mem="high">
+              <circle cx="200" cy="80" r="35" />
+              <text x="200" y="85" text-anchor="middle">ERP</text>
+              <text x="200" y="95" text-anchor="middle" class="node-pct">100%</text>
+            </g>
+            <g class="mindmap-node" data-mem="low">
+              <circle cx="320" cy="140" r="35" />
+              <text x="320" y="145" text-anchor="middle">Digitale</text>
+              <text x="320" y="155" text-anchor="middle">Transf.</text>
+              <text x="320" y="165" text-anchor="middle" class="node-pct">18%</text>
+            </g>
+            <g class="mindmap-node" data-mem="high">
+              <circle cx="320" cy="260" r="35" />
+              <text x="320" y="265" text-anchor="middle">CRM</text>
+              <text x="320" y="275" text-anchor="middle" class="node-pct">85%</text>
+            </g>
+            <g class="mindmap-node" data-mem="medium">
+              <circle cx="120" cy="300" r="35" />
+              <text x="120" y="305" text-anchor="middle">BPMN</text>
+              <text x="120" y="315" text-anchor="middle" class="node-pct">52%</text>
+            </g>
+            <g class="mindmap-node" data-mem="low">
+              <circle cx="280" cy="320" r="35" />
+              <text x="280" y="320" text-anchor="middle">Supply</text>
+              <text x="280" y="330" text-anchor="middle">Chain</text>
+              <text x="280" y="340" text-anchor="middle" class="node-pct">29%</text>
+            </g>
+          </svg>
+        </div>
+        <p class="visual-label">Synaptic Mapper — Dein Wissensnetzwerk</p>
+      </div>
+
+      <!-- Full Dashboard with Gamification + AI -->
+      <div class="visual-state visual-state-4">
+        <div class="dashboard full">
+          <div class="dashboard-top">
+            <div class="xp-section">
+              <span class="level-badge">Lv 1</span>
+              <div class="xp-bar-container">
+                <div class="xp-bar" style="width: 92%;"></div>
+              </div>
+              <span class="xp-number">460</span> / 500 XP
+            </div>
+            <div class="streak-badge">🔥 3 Tage</div>
+          </div>
+
+          <div class="live-section">
+            <h4>Live-Lernraum</h4>
+            <p>23 Lernende gerade online</p>
+            <div class="student-avatars">
+              <div class="avatar online">JV</div>
+              <div class="avatar online">JI</div>
+              <div class="avatar online">JF</div>
+              <div class="avatar online">EE</div>
+            </div>
+          </div>
+
+          <div class="subject-progress">
+            <h4>Meine Fächer</h4>
+            <div class="subject-item">
+              <div class="subject-name">Wirtschaftsinformatik</div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 49%;"></div>
+              </div>
+              <span class="progress-text">127 Min · 49%</span>
+            </div>
+            <div class="subject-item">
+              <div class="subject-name">Kosten- & Leistungsrechnung</div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 56%;"></div>
+              </div>
+              <span class="progress-text">45 Min · 56%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Tutor Sidebar -->
+        <div class="ai-tutor-sidebar">
+          <div class="ai-header">
+            <div class="online-dot"></div>
+            <span>KI-Tutor</span>
+          </div>
+          <div class="ai-empty">
+            Ich bin immer hier. Stell mir eine Frage. 🤖
+          </div>
+        </div>
+
+        <p class="visual-label">Dashboard mit KI-Tutor & Gamification</p>
+      </div>
+
+      <!-- Final State: CTA + Glow -->
+      <div class="visual-state visual-state-5">
+        <div class="dashboard full glowing">
+          <div class="dashboard-top">
+            <div class="xp-section">
+              <span class="level-badge">Lv 1</span>
+              <div class="xp-bar-container">
+                <div class="xp-bar" style="width: 92%;"></div>
+              </div>
+              <span class="xp-number">460</span> / 500 XP
+            </div>
+            <div class="streak-badge">🔥 3 Tage</div>
+          </div>
+        </div>
+
+        <!-- CTA Button -->
+        <button class="cta-button" onclick="window.open('https://flowly-study-network.lovable.app', '_blank')">
+          Jetzt starten ✨
+        </button>
+
+        <!-- Particle Effects -->
+        <div class="particles">
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+        </div>
+
+        <p class="visual-label">Bereit für Flow?</p>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>
